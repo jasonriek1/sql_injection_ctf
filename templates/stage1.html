@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stage 1</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; max-width: 760px; }
+    input { display: block; margin-bottom: 0.6rem; width: 100%; max-width: 360px; padding: 0.4rem; }
+    button { padding: 0.4rem 0.8rem; }
+    .msg { margin-top: 1rem; font-weight: bold; }
+    code { background: #f5f5f5; padding: 0.2rem 0.4rem; border-radius: 4px; display: block; margin-top: 0.4rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Stage 1: Vulnerable Login</h1>
+    <p>Goal: log in as <code>admin</code>.</p>
+    <form method="post">
+      <label>Username</label>
+      <input type="text" name="username" required>
+      <label>Password</label>
+      <input type="text" name="password" required>
+      <button type="submit">Login</button>
+    </form>
+
+    {% if message %}
+      <p class="msg">{{ message }}</p>
+    {% endif %}
+
+    {% if debug_query %}
+      <p>Executed query:</p>
+      <code>{{ debug_query }}</code>
+    {% endif %}
+
+    <p><a href="/">Back home</a></p>
+  </div>
+</body>
+</html>

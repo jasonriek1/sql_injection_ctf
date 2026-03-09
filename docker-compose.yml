@@ -1,0 +1,8 @@
+services:
+  sqli-ctf:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - FLAG_STAGE1=flag{stage1_admin_login_success}
+      - FLAG_STAGE2=flag{stage2_filter_bypass_success}
