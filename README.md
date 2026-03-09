@@ -60,3 +60,8 @@ python app.py
 - Default admin credentials are intentionally not shown to players.
 - Stage 1 should be solvable with beginner SQLi payloads.
 - Stage 2 blocks basic attempts like `OR 1=1 --`, but more advanced obfuscation can still work.
+
+## Organizer Guide
+
+- See ORGANIZER_SOLUTION_GUIDE.md for validation steps and intended solve paths.
+
